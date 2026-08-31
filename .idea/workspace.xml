@@ -1,13 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="4cddcad3-892d-416d-b14a-24baba504c81" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/ProjetoQueue/src.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ProjetoQueue/src/DoubleEndedQueue/DoubleEndedQueue.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ProjetoQueue/src/DoubleEndedQueue/Main.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ProjetoQueue/src/DoubleEndedQueue/Node.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-    </list>
+    <list default="true" id="4cddcad3-892d-416d-b14a-24baba504c81" name="Changes" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -23,22 +17,22 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "Luasqk"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Luasqk&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/vitorh-silva/ProjetoQueue",
-    "accountId": "1572f914-8c4c-4cf8-b63e-5be40c008f05"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/vitorh-silva/ProjetoQueue&quot;,
+    &quot;accountId&quot;: &quot;1572f914-8c4c-4cf8-b63e-5be40c008f05&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 0,
-  "fromUser": false
-}]]></component>
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 0,
+  &quot;fromUser&quot;: false
+}</component>
   <component name="ProjectId" id="3IeqD269eq6weewMtm0oC66pg1u" />
   <component name="ProjectLevelVcsManager">
     <ConfirmationsSetting value="2" id="Add" />
@@ -49,6 +43,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Application.Main.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
@@ -69,6 +64,7 @@
       <option name="presentableId" value="Default" />
       <updated>1788135259110</updated>
       <workItem from="1788135260251" duration="256000" />
+      <workItem from="1788135551642" duration="300000" />
     </task>
     <servers />
   </component>
