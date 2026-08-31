@@ -32,5 +32,8 @@ public class Main {
 
         System.out.println("\nPeek back: ");
         dbQueue.peekBack();
+
+        System.out.println("\nSearch value: ");
+        dbQueue.searchValue(3);
     }
 }

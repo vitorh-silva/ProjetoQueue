@@ -85,6 +85,19 @@ public class DoubleEndedQueue {
         System.out.println();
     }
 
+    public void searchValue(int value) {
+        Node currentNode = front;
+
+        while (currentNode != null) {
+            if (currentNode.value == value) {
+                System.out.println(currentNode.value);
+                return;
+            }
+            currentNode = currentNode.next;
+        }
+        System.out.println("value not found");
+    }
+
     public void peekFront(){
         System.out.println(front.value);
     }
